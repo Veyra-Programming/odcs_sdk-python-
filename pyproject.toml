@@ -29,10 +29,8 @@ keywords = [
 
 classifiers = [
     "Programming Language :: Python :: 3",
-    "Topic :: Software Development :: Libraries :: Python Modules",
-    "License :: OSI Approved :: Apache Software License"
+    "Topic :: Software Development :: Libraries :: Python Modules"
 ]
-
 dependencies = []
 
 [project.urls]
@@ -50,6 +48,21 @@ include-package-data = true
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["odcs_sdk*"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "W",
+    "F",
+    "I",
+]
+ignore = [
+    "E501",
+]
 
 [tool.setuptools.package-data]
 "odcs_sdk.star_backend.wasm" = ["*.js", "*.css"]

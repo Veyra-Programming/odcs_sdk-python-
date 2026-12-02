@@ -17,6 +17,7 @@ from . import star
 from . import haven
 from . import natural
 from .bridge import ContinuityBridge
+from .client import OdcsApiError, OdcsClient
 
 # Convenient top-level shortcuts
 run_star = star.run
@@ -44,6 +45,8 @@ __all__ = [
     "haven",
     "natural",
     "ContinuityBridge",
+    "OdcsClient",
+    "OdcsApiError",
     "run_star",
     "eval_star",
     "is_star_valid",
